@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mind-ar/dist/mindar-aframe.prod.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Ghostbusters AR</title>
+  </head>
+  <body>
+    <!-- UI Elements -->
+    <div id="ui-container">
+      <div id="logo-container">
+        <!-- Logo will go here -->
+      </div>
+      <div id="inventory">
+        <!-- Inventory items will go here -->
+      </div>
+      <button id="shoot-button">Disparar</button>
+    </div>
+
+    <a-scene mindar-image="imageTargetSrc: ./targets.mind;" color-space="sRGB" renderer="colorManagement: true, physicallyCorrectLights" vr-mode-ui="enabled: false" device-orientation-permission-ui="enabled: false">
+      <a-assets>
+        <!-- Asset definitions will go here -->
+      </a-assets>
+
+      <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
+
+      <a-entity mindar-image-target="targetIndex: 0">
+        <!-- Content to show on target found will go here -->
+      </a-entity>
+    </a-scene>
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.15.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.15.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.15.0/firebase-firestore-compat.js"></script>
+
+    <script src="components/gps-manager.js"></script>
+    <script src="firebase-config.js"></script> <script src="main.js" defer></script>
+    <script src="main.js"></script>
+  </body>
+</html>

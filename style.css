@@ -1,0 +1,40 @@
+/* Basic styling will go here */
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+#ui-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  pointer-events: none; /* Allow clicks to pass through to the AR scene */
+}
+
+#logo-container {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+#inventory {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+}
+
+#shoot-button {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  padding: 15px 25px;
+  font-size: 18px;
+  cursor: pointer;
+  pointer-events: auto; /* Re-enable pointer events for the button */
+}
